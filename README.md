@@ -71,9 +71,9 @@ Gene-Expression-Cancer-Dataset/
 ├── notebooks/
 │   └── 01_Dataset_Exploration.ipynb
 │
-├── results/
+├── result/
 │
-└── requirements.txt
+└── requirement.txt
 ```
 
 ## 5. Project Objectives
@@ -113,10 +113,20 @@ cd Gene-Expression-Cancer-Dataset
 Install the dependencies:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirement.txt
 ```
 
 The dataset files are available in the `data/` directory.
+
+Run the PCA pipeline from the project directory:
+
+```bash
+python PCA/main.py
+```
+
+The pipeline standardizes gene-expression values and reduces them to 50 principal
+components. It saves the component scores, cancer labels, sample IDs, explained
+variance, and plots under `result/`.
 
 ## 8. Dataset Sources
 
