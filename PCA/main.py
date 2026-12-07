@@ -26,7 +26,7 @@ def main():
     # Step 3: Apply PCA
     X_pca, explained_variance, cumulative_variance = apply_pca(
         X,
-        n_components=7
+        n_components=801
     )
 
     print("PCA shape:", X_pca.shape)
